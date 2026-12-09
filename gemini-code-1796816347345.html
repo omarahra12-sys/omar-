@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CardioCore | Human Heart Anatomy, Physiology & Pathology</title>
+  <!-- Links directly to your separate CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <!-- Inline SVG icon (guaranteed never to break like external image links) -->
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+          <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>
+        </svg>
+        <span>CardioCore</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#physiology">Physiology &amp; Facts</a>
+        <a href="#diseases">Pathologies</a>
+        <a href="#emergency" class="nav-alert">Emergency Signs</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Biology &amp; Clinical Medicine Guide</span>
+        <h1>Understanding the Human Cardiovascular System</h1>
+        <p>
+          Explore the electrophysiology, hemodynamic mechanics, common clinical pathologies, 
+          and acute warning signs of the body's most resilient muscular organ.
+        </p>
+        <div class="hero-actions">
+          <a href="#physiology" class="btn btn-primary">Explore Heart Facts</a>
+          <a href="#emergency" class="btn btn-outline">Red Flag Symptoms</a>
+        </div>
+      </div>
+
+      <!-- Clean Vector Diagram of Cardiac Conduction & Chambers -->
+      <div class="hero-visual" aria-label="Stylized ECG and Cardiac Chamber Diagram">
+        <div class="card-diagram">
+          <div class="diagram-header">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot teal"></span>
+            <span class="diagram-title">Normal Sinus Rhythm &amp; Hemodynamics</span>
+          </div>
+          <svg viewBox="0 0 400 180" class="ecg-svg" role="img" aria-label="Electrocardiogram waveform">
+            <!-- Subtle Grid Lines -->
+            <line x1="0" y1="45" x2="400" y2="45" class="grid-line" />
+            <line x1="0" y1="90" x2="400" y2="90" class="grid-line" />
+            <line x1="0" y1="135" x2="400" y2="135" class="grid-line" />
+            <!-- P-QRS-T Waveform -->
+            <path d="M 10 105 L 65 105 Q 78 88 90 105 L 112 105 L 122 122 L 136 28 L 150 142 L 160 105 L 195 105 Q 218 72 242 105 L 300 105 Q 313 88 325 105 L 347 105 L 357 122 L 371 28 L 385 142 L 395 105" 
+                  fill="none" stroke="var(--accent-crimson)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div class="diagram-legend">
+            <div><strong>P Wave:</strong> Atrial Depolarization</div>
+            <div><strong>QRS Complex:</strong> Ventricular Depolarization</div>
+            <div><strong>T Wave:</strong> Ventricular Repolarization</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 1: PHYSIOLOGY & FACTS ================= -->
+  <section id="physiology" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Anatomy &amp; Physiological Facts</h2>
+        <p>Core mechanical, electrical, and vascular metrics of a healthy adult heart.</p>
+      </div>
+
+      <!-- Key Metrics Bar -->
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-number">~100,000</span>
+          <span class="stat-label">Beats Per Day</span>
+          <p class="stat-desc">Driven autonomously by pacemaker cells in the sinoatrial (SA) node.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">~5 Liters</span>
+          <span class="stat-label">Cardiac Output / Min</span>
+          <p class="stat-desc">At rest, the heart pumps roughly the body's entire blood volume every minute.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">4 Chambers</span>
+          <span class="stat-label">Dual-Circuit Pump</span>
+          <p class="stat-desc">Right side drives low-pressure pulmonary circulation; left side drives systemic flow.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">96,000 km</span>
+          <span class="stat-label">Vascular Network</span>
+          <p class="stat-desc">Approximate combined length of arteries, arterioles, capillaries, and veins.</p>
+        </div>
+      </div>
+
+      <!-- Detailed Biological Cards -->
+      <div class="cards-grid">
+        <article class="info-card">
+          <h3>Intrinsic Electrical Conduction</h3>
+          <p>
+            Unlike skeletal muscle, cardiac myocytes do not require nervous system input to contract. 
+            Action potentials originate in the <strong>SA node</strong>, pause briefly at the <strong>AV node</strong> 
+            (allowing atrial emptying), and travel rapidly down the <strong>Bundle of His</strong> and 
+            <strong>Purkinje fibers</strong> for coordinated ventricular contraction.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>Coronary Perfusion During Diastole</h3>
+          <p>
+            While every other organ receives peak blood flow during ventricular contraction (systole), 
+            the myocardium itself is perfused primarily during <strong>ventricular relaxation (diastole)</strong>, 
+            when aortic pressure pushes blood into the left and right coronary arteries without muscular compression.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>Left Ventricular Wall Thickness</h3>
+          <p>
+            The left ventricular myocardium is roughly <strong>three times thicker</strong> (about 10–12 mm) 
+            than the right ventricle. This hypertrophy is biologically necessary to overcome systemic vascular 
+            resistance (~120 mmHg systolic) compared to low-resistance pulmonary vessels (~25 mmHg).
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 2: CARDIOVASCULAR DISEASES ================= -->
+  <section id="diseases" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Major Cardiovascular Pathologies</h2>
+        <p>Underlying mechanisms of common structural, vascular, and electrophysiological disorders.</p>
+      </div>
+
+      <div class="cards-grid two-col">
+        <article class="disease-card">
+          <div class="card-tag">Vascular / Ischemic</div>
+          <h3>Coronary Artery Disease (CAD)</h3>
+          <p>
+            <strong>Pathophysiology:</strong> Endothelial injury allows LDL cholesterol and macrophages to accumulate 
+            in the arterial intima, forming atherosclerotic plaques. Narrowing reduces coronary blood flow, 
+            causing exertional chest pain (<em>angina pectoris</em>).
+          </p>
+          <p>
+            <strong>Acute Risk:</strong> Plaque rupture triggers platelet aggregation and thrombus formation, 
+            leading to complete occlusion and myocardial infarction (heart attack).
+          </p>
+        </article>
+
+        <article class="disease-card">
+          <div class="card-tag">Hemodynamic</div>
+          <h3>Heart Failure (HFrEF &amp; HFpEF)</h3>
+          <p>
+            <strong>Pathophysiology:</strong> The heart cannot pump enough blood to meet metabolic demands. 
+            It occurs either through impaired contractility (reduced ejection fraction, often post-infarction) 
+            or impaired ventricular relaxation and stiffness (preserved ejection fraction, often due to chronic hypertension).
+          </p>
+          <p>
+            <strong>Clinical Presentation:</strong> Pulmonary venous congestion (dyspnea, orthopnea) and 
+            systemic venous backup (peripheral pitting edema, jugular venous distension).
+          </p>
+        </article>
+
+        <article class="disease-card">
+          <div class="card-tag">Electrophysiological</div>
+          <h3>Atrial Fibrillation (AFib)</h3>
+          <p>
+            <strong>Pathophysiology:</strong> Chaotic, rapid electrical impulses (350–600 bpm) originate 
+            from ectopic foci—most commonly near the pulmonary veins—causing the atria to quiver rather than contract effectively.
+          </p>
+          <p>
+            <strong>Clinical Risk:</strong> Blood stasis in the left atrial appendage promotes thrombus formation, 
+            significantly increasing the risk of embolic ischemic stroke.
+          </p>
+        </article>
+
+        <article class="disease-card">
+          <div class="card-tag">Structural / Valvular</div>
+          <h3>Aortic Stenosis</h3>
+          <p>
+            <strong>Pathophysiology:</strong> Progressive calcification and stiffening of the aortic valve cusps 
+            restricts blood outflow from the left ventricle into the aorta, creating a high-pressure gradient.
+          </p>
+          <p>
+            <strong>Classic Triad:</strong> Exertional dyspnea, angina, and syncope (fainting) due to fixed 
+            cardiac output during physical exertion.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 3: EMERGENCY HOSPITAL SIGNS ================= -->
+  <section id="emergency" class="section">
+    <div class="container">
+      <div class="emergency-banner">
+        <div class="emergency-header">
+          <span class="alert-pill">Urgent Clinical Red Flags</span>
+          <h2>When to Seek Immediate Emergency Hospital Care</h2>
+          <p>
+            Acute cardiovascular events are time-critical ("time is muscle"). Call local emergency medical 
+            services immediately—do not drive yourself—if any of the following signs occur:
+          </p>
+        </div>
+
+        <div class="emergency-grid">
+          <div class="symptom-item">
+            <h3>1. Ischemic Chest Discomfort</h3>
+            <p>
+              Pressure, squeezing, fullness, or heavy pain in the center or left side of the chest 
+              lasting more than a few minutes, or resolving and returning.
+            </p>
+          </div>
+
+          <div class="symptom-item">
+            <h3>2. Radiating Upper-Body Pain</h3>
+            <p>
+              Discomfort spreading to one or both arms (classic left ulnar distribution), the back, 
+              neck, jaw, or epigastric (upper stomach) region.
+            </p>
+          </div>
+
+          <div class="symptom-item">
+            <h3>3. Unexplained Dyspnea &amp; Diaphoresis</h3>
+            <p>
+              Sudden shortness of breath at rest or minimal exertion, accompanied by cold sweats, 
+              nausea, or an acute sense of impending doom.
+            </p>
+          </div>
+
+          <div class="symptom-item">
+            <h3>4. Syncope or Acute Neurological Deficits</h3>
+            <p>
+              Fainting, severe dizziness, sudden palpitations with lightheadedness, or stroke signs 
+              (facial drooping, unilateral arm weakness, slurred speech).
+            </p>
+          </div>
+        </div>
+
+        <div class="medical-note">
+          <strong>Clinical Note:</strong> Women, older adults, and individuals with diabetes frequently present 
+          with atypical myocardial ischemia—such as isolated fatigue, nausea, shortness of breath, or upper back pain 
+          without classic crushing chest pain.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>CardioCore Educational Resource</strong> — Designed for biology and medical students.</p>
+      <p class="disclaimer">
+        Disclaimer: This webpage is for educational and informational purposes only and does not substitute 
+        for professional medical diagnosis, advice, or emergency care.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

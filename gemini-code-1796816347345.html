@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CardioCore | Human Heart Anatomy, Physiology & Pathology</title>
+  <title>HeartGuider | Human Heart Anatomy, Physiology & Pathology</title>
   <!-- Links directly to your separate CSS file -->
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -18,13 +18,14 @@
           <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
           <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>
         </svg>
-        <span>CardioCore</span>
+        <span>HeartGuider</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#physiology">Physiology &amp; Facts</a>
         <a href="#diseases">Pathologies</a>
         <a href="#emergency" class="nav-alert">Emergency Signs</a>
+        <button type="button" class="dark-btn" onclick="document.body.classList.toggle('dark')">Dark Mode</button>
       </nav>
     </div>
   </header>
@@ -134,6 +135,7 @@
             resistance (~120 mmHg systolic) compared to low-resistance pulmonary vessels (~25 mmHg).
           </p>
         </article>
+        <button type="button" class="btn btn-primary" onclick="checkBpm()" style="margin-top: 20px;">Check Your Heart Rate</button>
       </div>
     </div>
   </section>
@@ -270,6 +272,18 @@
       </p>
     </div>
   </footer>
-
+<a href="#" class="top-btn">↑ Top</a>
+<script>
+  function checkBpm() {
+    let bpm = prompt("Type your heart rate (beats per minute):");
+    if (bpm >= 60 && bpm <= 100) {
+      alert("Normal! A healthy resting heart rate is 60 to 100.");
+    } else if (bpm < 60 && bpm > 0) {
+      alert("Low (under 60). Common for athletes, or check with a doctor.");
+    } else if (bpm > 100) {
+      alert("High (over 100). Normal if you just exercised, otherwise rest and check again.");
+    }
+  }
+</script>
 </body>
 </html>
